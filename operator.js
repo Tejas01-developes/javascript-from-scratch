@@ -93,4 +93,16 @@
 // body.set("age","21")
 // body.forEach((key,value)=>console.log(value))
 
+function counter(){
+    let count=0
+    return {inc:()=>console.log(++count), dec:()=>console.log(--count), value:()=>console.log(count)}
+    
+}
+const count=new counter()
+count.inc()
+count.inc()
+count.inc()
+count.dec()
+count.value()
+
 
