@@ -1,0 +1,396 @@
+JAVASCRIPT ROADMAP + DAILY PRACTICE  (level: junior backend dev)
+================================================================
+
+MARKS
+  [IMP]     = most asked in interviews, learn this very well
+  [THEORY]  = only understand + explain in words, no need to code much
+  (no mark) = normal, practice with code
+
+
+DAILY ROUTINE  (~1 hour)
+  20 min  -> 1 JS topic from the roadmap (read + write small examples)
+  30 min  -> 2 DSA questions (easy) in plain JS, no help for first 15 min
+  10 min  -> revise yesterday's topic, write 3 lines of notes
+
+  Rule: solve on your own first. Check solution only after trying.
+  Practice site: leetcode.com (easy) or write in a .js file and run with node
+
+
+----------------------------------------------------------------
+PART 1 : JS CORE  (weeks 1-3)
+----------------------------------------------------------------
+  - var / let / const, block scope                          [IMP]
+  - hoisting, temporal dead zone                            [IMP]
+  - == vs ===, truthy / falsy, typeof                       [IMP]
+  - functions: normal vs arrow, default params, rest / spread
+  - destructuring (object + array)
+  - closures  (very important for interviews)               [IMP]
+  - "this" keyword, call / apply / bind                     [IMP]
+  - array methods: map, filter, reduce, find, some, every, sort, includes   [IMP]
+  - object methods: Object.keys / values / entries, Object.freeze
+  - shallow vs deep copy (spread vs structuredClone)        [IMP]
+  - optional chaining ?.  and  nullish ??
+  - template literals, string methods (split, slice, trim, replace)
+
+
+----------------------------------------------------------------
+PART 2 : ASYNC JS  (weeks 4-5)
+----------------------------------------------------------------
+  - call stack, event loop, callback queue, microtask queue [IMP] [THEORY]
+  - setTimeout vs Promise order (predict the output questions)  [IMP]
+  - callbacks -> promises -> async / await                  [IMP]
+  - Promise.all, Promise.allSettled, Promise.race, Promise.any  [IMP]
+  - try / catch with async, error handling                  [IMP]
+  - fetch API, AbortController (timeout a request)
+  - write your own: sleep(ms), retry(fn, times), debounce, throttle   [IMP]
+
+
+----------------------------------------------------------------
+PART 3 : OBJECTS, CLASSES, MODULES  (week 6)
+----------------------------------------------------------------
+  - prototypes, prototype chain                             [IMP] [THEORY]
+  - class, constructor, extends, super, static, private #fields
+  - getters / setters                                       [THEORY]
+  - ES modules (import/export) vs CommonJS (require)        [IMP] [THEORY]
+  - Map, Set, WeakMap  (when to use Map over object)
+  - JSON.stringify / JSON.parse
+
+
+----------------------------------------------------------------
+PART 4 : NODE.JS  (weeks 7-8)
+----------------------------------------------------------------
+  - how Node runs JS (single thread + event loop + libuv)   [IMP] [THEORY]
+  - fs (read/write files), path, os
+  - process.env, process.argv
+  - EventEmitter                                            [THEORY]
+  - Buffer, streams (read a big file without loading it all)    [IMP] [THEORY]
+  - http module: make a server without Express once
+  - npm, package.json, scripts, dependencies vs devDependencies [IMP] [THEORY]
+
+
+----------------------------------------------------------------
+PART 5 : TYPESCRIPT  (weeks 9-10)
+----------------------------------------------------------------
+  - types, interface vs type                                [IMP]
+  - union, optional ?, literal types, enums
+  - generics  (function identity<T>(x: T): T)               [IMP]
+  - utility types: Partial, Pick, Omit, Record
+  - typing Express req / res, typing API responses
+
+
+----------------------------------------------------------------
+DSA PRACTICE  (easy, in JS, go in this order)
+----------------------------------------------------------------
+
+1) BASICS / MATH
+  - reverse a number
+  - check prime number
+  - factorial, fibonacci (loop + recursion)                 [IMP]
+  - sum of digits
+  - check palindrome number
+
+2) ARRAYS
+  - find max / min / second largest                         [IMP]
+  - reverse an array (without .reverse())
+  - remove duplicates                                       [IMP]
+  - move all zeros to the end                               [IMP]
+  - rotate array by k
+  - check if array is sorted
+  - merge two sorted arrays                                 [IMP]
+
+3) STRINGS
+  - reverse a string                                        [IMP]
+  - check palindrome string                                 [IMP]
+  - count vowels
+  - first non-repeating character                           [IMP]
+  - check two strings are anagrams                          [IMP]
+  - capitalize first letter of each word
+  - longest word in a sentence
+
+4) HASHMAP (object / Map)
+  - count frequency of each element                         [IMP]
+  - two sum                                                 [IMP]
+  - find duplicates in array
+  - group anagrams
+  - most frequent element
+
+5) TWO POINTERS
+  - valid palindrome (ignore spaces/symbols)                [IMP]
+  - remove duplicates from sorted array
+  - pair with given sum in sorted array
+  - container with most water
+
+6) SLIDING WINDOW
+  - max sum of subarray of size k                           [IMP]
+  - longest substring without repeating characters          [IMP]
+  - smallest subarray with sum >= target
+
+7) STACK / QUEUE
+  - valid parentheses                                       [IMP]
+  - implement stack and queue using array
+  - next greater element
+  - min stack
+
+8) SEARCHING / SORTING
+  - linear search, binary search                            [IMP]
+  - first and last position of element
+  - bubble sort, selection sort, insertion sort (write once)
+  - merge sort (understand divide and conquer)              [THEORY]
+
+9) RECURSION
+  - print 1 to n, n to 1
+  - power(x, n)
+  - flatten a nested array                                  [IMP]
+  - all subsets of an array
+
+10) LINKED LIST  (basic)
+  - create a linked list with class
+  - reverse a linked list                                   [IMP]
+  - find middle node
+  - detect a cycle                                          [THEORY]
+
+
+----------------------------------------------------------------
+JS INTERVIEW "WRITE IT YOURSELF" LIST  (do 1 per week)
+----------------------------------------------------------------
+  - your own map, filter, reduce  (Array.prototype.myMap)   [IMP]
+  - debounce and throttle                                   [IMP]
+  - deep clone an object
+  - flatten an object  {a:{b:1}} -> {"a.b":1}
+  - Promise.all from scratch                                [IMP]
+  - memoize a function                                      (done)
+  - curry: sum(1)(2)(3)                                     [IMP]
+
+
+----------------------------------------------------------------
+CHECK YOURSELF
+----------------------------------------------------------------
+  After Part 2 -> you can predict output of setTimeout / Promise code
+  After Part 4 -> you can explain how Node handles 1000 requests
+  After DSA 1-6 -> you can solve most easy LeetCode questions
+  Target: 1 easy question daily = ~300 questions in a year
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Destructuring
+
+🔮 Predict
+
+// Q1
+const [a, b] = [10, 20, 30]
+console.log(a, b)
+
+// Q2
+const [x, , z] = [1, 2, 3]
+console.log(x, z)
+
+// Q3
+const { name, age } = { name: "Tejas", city: "Savli" }
+console.log(name, age)
+
+// Q4
+const { name: userName } = { name: "Tejas" }
+console.log(userName)
+console.log(name)   // careful!
+
+// Q5
+const [p = 5, q = 10] = [1]
+console.log(p, q)
+
+// Q6
+const { role = "employee" } = { role: undefined }
+const { type = "IT" } = { type: null }
+console.log(role, type)   // tricky: undefined vs null
+
+// Q7
+const [first, ...rest] = [1, 2, 3, 4]
+console.log(first, rest)
+
+// Q8
+const user = { id: 1, profile: { city: "Pune", skills: ["js", "node"] } }
+const { profile: { city, skills: [firstSkill] } } = user
+console.log(city, firstSkill)
+
+✍️ Write
+
+1. Swap 2 variables let a = 1, b = 2 in one line using array destructuring.
+2. Write function printUser({ name, age = 18 }) that prints "Tejas is 21". Call it with and without age.
+3. From const job = { id: 5, postname: "Backend Dev", city: "Pune", salary: 50000 }, take out salary, and put everything else in a new object called publicJob. (Hint: ...rest.)
+4. You have const res = { success: true, data: { user: { name: "Tejas", email: "t@x.com" } } }. Get name and email in one line.
+5. Loop over [{name:"a", age:20}, {name:"b", age:22}] with for...of, and destructure inside the loop to print name - age.
+6. ⭐ Backend style: write function createUser(req) that destructures name, email and password from req.body, with role defaulting to "employee", and returns them as an object.
+
+2. Closures [IMP]
+
+🔮 Predict
+
+// Q1
+function outer() {
+  let x = 10
+  return function () { return x }
+}
+console.log(outer()())
+
+// Q2
+function make() {
+  let count = 0
+  return () => ++count
+}
+const c1 = make()
+const c2 = make()
+console.log(c1(), c1(), c2(), c1())
+
+// Q3
+let msg = "global"
+function show() { console.log(msg) }
+function run() {
+  let msg = "inside run"
+  show()
+}
+run()
+
+// Q4
+function outer() {
+  let x = 1
+  const f = () => console.log(x)
+  x = 99
+  return f
+}
+outer()()
+
+// Q5
+const fns = []
+for (var i = 0; i < 3; i++) fns.push(() => i)
+console.log(fns.map(f => f()))
+
+// Q6  (same, with let)
+const fns2 = []
+for (let j = 0; j < 3; j++) fns2.push(() => j)
+console.log(fns2.map(f => f()))
+
+✍️ Write
+
+1. counter() that returns an object with increment(), decrement() and getValue(). The count must be private: no one can change it from outside.
+2. multiplier(n): const double = multiplier(2); double(5) gives 10, and const triple = multiplier(3); triple(5) gives 15.
+3. once(fn): you already did this ✅. Now write limit(fn, n), which runs fn at most n times and returns the last result after that.
+4. Bank account: createAccount(1000) returns { deposit(x), withdraw(x), balance() }. withdraw must not allow going below 0. The balance must be private.
+5. idGenerator(): every call to nextId() gives 1, 2, 3...
+6. ⭐ Rate limiter (backend style): createLimiter(3) returns a function allow() that returns true the first 3 times and false after that. This is how the core of a real rate-limit middleware works.
+7. ⭐ Fix this bug without changing var to let. Make it print 0 1 2. (Hint: an IIFE or a function that creates a new scope.)
+for (var i = 0; i < 3; i++) {
+  setTimeout(() => console.log(i), 100)
+}
+
+3. this + call / apply / bind [IMP]
+
+First, the rule: this depends on how the function is called, not where it's written. Arrow functions have no own this; they take it from the outside.
+
+🔮 Predict
+
+// Q1
+const user = {
+  name: "Tejas",
+  greet() { console.log(this.name) }
+}
+user.greet()
+
+// Q2
+const greet = user.greet
+greet()                        // lost this!
+
+// Q3
+const user2 = {
+  name: "Tejas",
+  greet: () => console.log(this.name)
+}
+user2.greet()                  // arrow function
+
+// Q4
+const user3 = {
+  name: "Tejas",
+  greet() {
+    const inner = () => console.log(this.name)
+    inner()
+  }
+}
+user3.greet()
+
+// Q5
+const user4 = {
+  name: "Tejas",
+  greet() {
+    function inner() { console.log(this?.name) }
+    inner()
+  }
+}
+user4.greet()
+
+// Q6
+const user5 = {
+  name: "Tejas",
+  greet() { setTimeout(function () { console.log(this?.name) }, 0) }
+}
+const user6 = {
+  name: "Tejas",
+  greet() { setTimeout(() => console.log(this.name), 0) }
+}
+user5.greet()
+user6.greet()
+
+// Q7
+function intro(city, age) {
+  console.log(`${this.name} from ${city}, ${age}`)
+}
+const p = { name: "Tejas" }
+intro.call(p, "Savli", 21)
+intro.apply(p, ["Savli", 21])
+const later = intro.bind(p, "Savli")
+later(21)
+
+// Q8
+const a = { name: "A" }
+const b = { name: "B" }
+function show() { console.log(this.name) }
+const bound = show.bind(a)
+bound.call(b)                  // tricky: can you re-bind?
+
+✍️ Write
+
+1. Make an object car with brand and a method info() that prints "Brand: BMW" using this.
+2. Borrow a method: const p1 = { name: "Tejas", hi() { ... } } and const p2 = { name: "Rahul" }. Make p1.hi print "Hi Rahul" without copying the function (use call).
+3. Write a function sum() that adds this.a + this.b. Call it with call, then with apply, then make a bound version with bind.
+4. Math.max takes numbers, not an array. Use apply to get the max of [4, 9, 2]. Then do the same with spread.
+5. Fix the lost this:
+const counter = {
+  count: 0,
+  inc() { this.count++; console.log(this.count) }
+}
+setTimeout(counter.inc, 100)   // prints NaN — fix it in 2 ways (bind + arrow)
+6. ⭐ Write your own bind: Function.prototype.myBind = function (obj, ...args) { ... }. It must return a new function that calls the original with obj as this. This is a very common interview question.
+7. ⭐ Write your own call: Function.prototype.myCall. (Hint: temporarily put the function on the object, call it, then delete it.)
+
+📋 Explain in your own words (interview practice)
+
+Write 2–3 lines for each, without looking anything up:
+1. What is destructuring, and why is it useful in backend code?
+2. What is a closure? Give 1 real use.
+3. Why does this get "lost" when you pass a method into setTimeout?
+4. What's the difference between call, apply and bind?
+5. Why don't arrow functions have their own this, and when is that useful?
+
+Order: destructuring (easiest, about 1 day), then closures (2 days), then this/call/bind (2–3 days, the hardest).
