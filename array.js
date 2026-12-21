@@ -21,3 +21,5 @@
     
 // }
 // }
+
+//push and pop work from back of the arrya nad shigt and unshift work on the front of the array and here work eans remove and add element

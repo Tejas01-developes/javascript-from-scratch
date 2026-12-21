@@ -260,3 +260,32 @@
 
 // const [p=5,q=10]=[1]     // this alos got it how value got but no sure of hte concept
 // console.log(p,q);
+
+
+// const recivefields=(fields)=>{
+//     console.log(fields);
+// }
+
+// recivefields({name:"Tejas",age:21})
+
+
+// const a={
+//     name:"Tejas",
+//     age:21
+// }
+
+// for(const i of Object.keys(a)){
+//     console.log(a[i]);
+// }
+
+
+// const a=[0,12,0,1,2]
+
+// let i=0;
+// while(i < a.length){
+// if(a[i] === 0){
+//     console.log(a.splice(i,1));
+//     i++
+// }
+
+// }
