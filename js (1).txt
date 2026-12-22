@@ -178,15 +178,6 @@ CHECK YOURSELF
 
 
 
-
-
-
-
-
-
-
-
-
 1. Destructuring
 
 🔮 Predict
